@@ -6,13 +6,14 @@ On an infinite board, a rook can have infinitely many moves. Relative Chess hand
 at absolute squares. Moves that lead to the same relationships form one group, and the engine searches those groups.
 
 - **Rules and search in Rust:** exact coordinates of any size, legal moves, move groups, PUCT and Gumbel tree search.
-- **A small relative transformer** (about 5.5 million parameters) that judges positions and ranks moves. It uses no absolute positions and no graph
+- **A small relative transformer** (about 5.9 million parameters) that judges positions and ranks moves. It uses no absolute positions and no graph
   neural network.
 - **Self-play training** in PyTorch. The network learns only from its own games, without human games or another engine's moves or scores.
 - **A local web page** to play against the engine, watch engines play each other, and look through its analysis.
 
 This is a research project under heavy development. It isn't yet as strong as [Apeiron](https://github.com/FirePlank/infinite-chess-engine), the
-engine it is measured against. Trained weights are not included, so out of the box you play against the built-in search.
+engine it is measured against. Out of the box you play against the built-in search; a trained network is a separate download on the
+[releases page](https://github.com/VeryG00dName/relative-chess/releases).
 
 ## Play in your browser
 
@@ -29,6 +30,8 @@ Then open http://localhost:8787. The server only listens on your own computer. O
 This needs Python 3.12 and works best with an NVIDIA GPU.
 
 ```bash
+mkdir -p runs/release
+curl -L -o runs/release/model-1070.pt https://github.com/VeryG00dName/relative-chess/releases/download/student-1070/model-1070.pt
 python3.12 -m venv ~/.cache/relative-chess/gpu-env
 ~/.cache/relative-chess/gpu-env/bin/pip install -r requirements-gpu.txt
 bash scripts/build_native.sh
@@ -36,7 +39,8 @@ bash scripts/setup_apeiron.sh
 ~/.cache/relative-chess/gpu-env/bin/python scripts/run_web_engine.py
 ```
 
-Keep the page from the first step running beside it. Checkpoints under `runs/` appear in the page's engine list.
+Keep the page from the first step running beside it. Networks under `runs/` named `model-<number>.pt` appear in the page's
+engine list.
 `setup_apeiron.sh` downloads and builds a fixed version of Apeiron, which the page offers as an opponent.
 
 ## How it works
