@@ -1,0 +1,9 @@
+{
+  "pieces": [
+    {"id":0,"color":"white","kind":"K","at":{"x":"-5","y":"-4"}},
+    {"id":1,"color":"white","kind":"R","at":{"x":"-3","y":"2"}},
+    {"id":6,"color":"black","kind":"K","at":{"x":"9","y":"10"}},
+    {"id":7,"color":"black","kind":"Q","at":{"x":"7","y":"5"}}
+  ],
+  "turn":"white"
+}

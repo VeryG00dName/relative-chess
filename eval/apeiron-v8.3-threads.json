@@ -1,0 +1,23 @@
+{
+  "name": "Apeiron",
+  "repository": "https://github.com/FirePlank/infinite-chess-engine",
+  "commit": "c8c0b544e59a547c907a5122b1146a2cec49477c",
+  "upstream_version": "8.3.0",
+  "license": "GPL-3.0-only",
+  "protocol": "sprt serve JSON lines",
+  "toolchain": "nightly-2025-11-15",
+  "cargo_features": [
+    "sprt",
+    "multithreading"
+  ],
+  "default_features": false,
+  "cpu_workers": 8,
+  "dependency_lock": "eval/apeiron-v8.3.Cargo.lock",
+  "dependency_lock_sha256": "ecada2beea2b2880b78495cc987a46dc0994b4dc4c406d86409016eac5cd3ab6",
+  "cache_directory": "apeiron-v8.3",
+  "target_directory": "/tmp/relative-chess-apeiron-v8.3-threads-target",
+  "note": "The pinned 8.3.0 source built with its multithreading feature (Lazy SMP, the default of its browser build) and run with APEIRON_THREADS=8, as many CPU threads as our search uses. Evaluation only.",
+  "purpose": "Evaluation opponent only. No teacher moves, score targets, or opponent games are added to training replay.",
+  "label": "8.3.0 · 8 threads",
+  "threads": 8
+}

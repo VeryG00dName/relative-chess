@@ -1,0 +1,18 @@
+[package]
+name = "relative-chess"
+default-run = "relative-chess"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "An experimental infinite-chess engine built around relative actions and budgeted search"
+license = "MIT"
+
+[dependencies]
+rayon = "=1.12.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tiny_http = "0.12"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

@@ -1,0 +1,9 @@
+target/
+/.venv/
+__pycache__/
+/runs/
+/models/*.json
+!/models/example.json
+*.log
+.pytest_cache/
+*:Zone.Identifier

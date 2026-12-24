@@ -1,0 +1,537 @@
+{
+  "name": "apeiron-match-v1",
+  "purpose": "evaluation_only",
+  "selection": "Two fixed non-puzzle starts chosen before observing any opponent result; same start with player colors swapped. Base positions plus legal prefixes preserve history in both engines.",
+  "exact_start_overlap_with_multimove_v2": false,
+  "novelty_scope": "Does not establish that these positions or their relative geometries never occur in self-play replay.",
+  "cases": [
+    {
+      "name": "classical-fianchetto",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "2",
+            "y": "2"
+          },
+          "to": {
+            "x": "2",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "7"
+          },
+          "to": {
+            "x": "7",
+            "y": "6"
+          }
+        },
+        {
+          "from": {
+            "x": "3",
+            "y": "1"
+          },
+          "to": {
+            "x": "2",
+            "y": "2"
+          }
+        },
+        {
+          "from": {
+            "x": "6",
+            "y": "8"
+          },
+          "to": {
+            "x": "7",
+            "y": "7"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "1"
+          },
+          "to": {
+            "x": "6",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "8"
+          },
+          "to": {
+            "x": "6",
+            "y": "6"
+          }
+        }
+      ]
+    },
+    {
+      "name": "open-development",
+      "position": {
+        "castling": "",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "-5",
+              "y": "-4"
+            },
+            "color": "white",
+            "id": 0,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "-3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 1,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "-2"
+            },
+            "color": "white",
+            "id": 2,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "-1",
+              "y": "-1"
+            },
+            "color": "white",
+            "id": 3,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 4,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "0",
+              "y": "3"
+            },
+            "color": "white",
+            "id": 5,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "9",
+              "y": "10"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "5"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "9"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "6"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "3",
+            "y": "1"
+          },
+          "to": {
+            "x": "4",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "6",
+            "y": "2"
+          },
+          "to": {
+            "x": "5",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "-1",
+            "y": "-1"
+          },
+          "to": {
+            "x": "0",
+            "y": "0"
+          }
+        }
+      ]
+    }
+  ]
+}

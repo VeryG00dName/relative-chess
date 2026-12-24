@@ -1,0 +1,4435 @@
+{
+  "purpose": "frozen_evaluation_only_checkpoint_match",
+  "version": 1,
+  "cases": [
+    {
+      "name": "prefix-01",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "5",
+            "y": "2"
+          },
+          "to": {
+            "x": "5",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "5",
+            "y": "7"
+          },
+          "to": {
+            "x": "5",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "1"
+          },
+          "to": {
+            "x": "6",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "2",
+            "y": "8"
+          },
+          "to": {
+            "x": "3",
+            "y": "6"
+          }
+        },
+        {
+          "from": {
+            "x": "6",
+            "y": "1"
+          },
+          "to": {
+            "x": "3",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "6",
+            "y": "8"
+          },
+          "to": {
+            "x": "3",
+            "y": "5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prefix-02",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "4",
+            "y": "2"
+          },
+          "to": {
+            "x": "4",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "7"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "3",
+            "y": "2"
+          },
+          "to": {
+            "x": "3",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "5",
+            "y": "7"
+          },
+          "to": {
+            "x": "5",
+            "y": "6"
+          }
+        },
+        {
+          "from": {
+            "x": "2",
+            "y": "1"
+          },
+          "to": {
+            "x": "3",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "8"
+          },
+          "to": {
+            "x": "6",
+            "y": "6"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prefix-03",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "3",
+            "y": "2"
+          },
+          "to": {
+            "x": "3",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "5",
+            "y": "7"
+          },
+          "to": {
+            "x": "5",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "2",
+            "y": "1"
+          },
+          "to": {
+            "x": "3",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "8"
+          },
+          "to": {
+            "x": "6",
+            "y": "6"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "2"
+          },
+          "to": {
+            "x": "7",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "7"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prefix-04",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "5",
+            "y": "2"
+          },
+          "to": {
+            "x": "5",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "3",
+            "y": "7"
+          },
+          "to": {
+            "x": "3",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "1"
+          },
+          "to": {
+            "x": "6",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "7"
+          },
+          "to": {
+            "x": "4",
+            "y": "6"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "2"
+          },
+          "to": {
+            "x": "4",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "3",
+            "y": "5"
+          },
+          "to": {
+            "x": "4",
+            "y": "4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prefix-05",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "5",
+            "y": "2"
+          },
+          "to": {
+            "x": "5",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "5",
+            "y": "7"
+          },
+          "to": {
+            "x": "5",
+            "y": "6"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "2"
+          },
+          "to": {
+            "x": "4",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "7"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "2",
+            "y": "1"
+          },
+          "to": {
+            "x": "3",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "8"
+          },
+          "to": {
+            "x": "6",
+            "y": "6"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prefix-06",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "5",
+            "y": "2"
+          },
+          "to": {
+            "x": "5",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "3",
+            "y": "7"
+          },
+          "to": {
+            "x": "3",
+            "y": "6"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "2"
+          },
+          "to": {
+            "x": "4",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "7"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "2",
+            "y": "1"
+          },
+          "to": {
+            "x": "3",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "5"
+          },
+          "to": {
+            "x": "5",
+            "y": "4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prefix-07",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "4",
+            "y": "2"
+          },
+          "to": {
+            "x": "4",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "8"
+          },
+          "to": {
+            "x": "6",
+            "y": "6"
+          }
+        },
+        {
+          "from": {
+            "x": "3",
+            "y": "2"
+          },
+          "to": {
+            "x": "3",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "5",
+            "y": "7"
+          },
+          "to": {
+            "x": "5",
+            "y": "6"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "1"
+          },
+          "to": {
+            "x": "6",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "7"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prefix-08",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "4",
+            "y": "2"
+          },
+          "to": {
+            "x": "4",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "7"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "1"
+          },
+          "to": {
+            "x": "6",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "8"
+          },
+          "to": {
+            "x": "6",
+            "y": "6"
+          }
+        },
+        {
+          "from": {
+            "x": "5",
+            "y": "2"
+          },
+          "to": {
+            "x": "5",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "5",
+            "y": "7"
+          },
+          "to": {
+            "x": "5",
+            "y": "6"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prefix-09",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "5",
+            "y": "2"
+          },
+          "to": {
+            "x": "5",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "7"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "5",
+            "y": "4"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "8"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "2",
+            "y": "1"
+          },
+          "to": {
+            "x": "3",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "5"
+          },
+          "to": {
+            "x": "4",
+            "y": "6"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prefix-10",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "7",
+            "y": "1"
+          },
+          "to": {
+            "x": "6",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "7"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "2"
+          },
+          "to": {
+            "x": "7",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "8"
+          },
+          "to": {
+            "x": "6",
+            "y": "6"
+          }
+        },
+        {
+          "from": {
+            "x": "6",
+            "y": "1"
+          },
+          "to": {
+            "x": "7",
+            "y": "2"
+          }
+        },
+        {
+          "from": {
+            "x": "3",
+            "y": "7"
+          },
+          "to": {
+            "x": "3",
+            "y": "5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prefix-11",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "2",
+            "y": "2"
+          },
+          "to": {
+            "x": "2",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "5",
+            "y": "7"
+          },
+          "to": {
+            "x": "5",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "3",
+            "y": "1"
+          },
+          "to": {
+            "x": "2",
+            "y": "2"
+          }
+        },
+        {
+          "from": {
+            "x": "2",
+            "y": "8"
+          },
+          "to": {
+            "x": "3",
+            "y": "6"
+          }
+        },
+        {
+          "from": {
+            "x": "5",
+            "y": "2"
+          },
+          "to": {
+            "x": "5",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "7",
+            "y": "8"
+          },
+          "to": {
+            "x": "6",
+            "y": "6"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prefix-12",
+      "position": {
+        "castling": "KQkq",
+        "ep": null,
+        "fullmove": 1,
+        "halfmove": 0,
+        "history": [],
+        "pieces": [
+          {
+            "at": {
+              "x": "1",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 0,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 1,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 2,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 3,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 4,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 5,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 6,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "8"
+            },
+            "color": "black",
+            "id": 7,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 8,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 9,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 10,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 11,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 12,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 13,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 14,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "7"
+            },
+            "color": "black",
+            "id": 15,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 16,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 17,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 18,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 19,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 20,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 21,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 22,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "2"
+            },
+            "color": "white",
+            "id": 23,
+            "kind": "P"
+          },
+          {
+            "at": {
+              "x": "1",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 24,
+            "kind": "R"
+          },
+          {
+            "at": {
+              "x": "2",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 25,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "3",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 26,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "4",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 27,
+            "kind": "Q"
+          },
+          {
+            "at": {
+              "x": "5",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 28,
+            "kind": "K"
+          },
+          {
+            "at": {
+              "x": "6",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 29,
+            "kind": "B"
+          },
+          {
+            "at": {
+              "x": "7",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 30,
+            "kind": "N"
+          },
+          {
+            "at": {
+              "x": "8",
+              "y": "1"
+            },
+            "color": "white",
+            "id": 31,
+            "kind": "R"
+          }
+        ],
+        "rules": {
+          "black_promotion": "1",
+          "bounds": null,
+          "fifty_move": true,
+          "white_promotion": "8"
+        },
+        "turn": "white"
+      },
+      "moves": [
+        {
+          "from": {
+            "x": "5",
+            "y": "2"
+          },
+          "to": {
+            "x": "5",
+            "y": "4"
+          }
+        },
+        {
+          "from": {
+            "x": "3",
+            "y": "7"
+          },
+          "to": {
+            "x": "3",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "3",
+            "y": "2"
+          },
+          "to": {
+            "x": "3",
+            "y": "3"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "7"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "5",
+            "y": "4"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        },
+        {
+          "from": {
+            "x": "4",
+            "y": "8"
+          },
+          "to": {
+            "x": "4",
+            "y": "5"
+          }
+        }
+      ]
+    }
+  ],
+  "selection": "Twelve distinct six-ply prefixes fixed without model moves/scores or match outcomes. Both colors per prefix, no training use; not guaranteed absent from historical replay."
+}

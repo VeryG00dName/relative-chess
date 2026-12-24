@@ -1,0 +1,15 @@
+{
+  "name": "Apeiron",
+  "repository": "https://github.com/FirePlank/infinite-chess-engine",
+  "commit": "b928c46c04471f6e85cc639ec20a88ff898da476",
+  "upstream_version": "7.10.0",
+  "license": "GPL-3.0-only",
+  "protocol": "sprt serve JSON lines",
+  "toolchain": "nightly-2025-11-15",
+  "cargo_features": ["sprt"],
+  "default_features": false,
+  "cpu_workers": 1,
+  "dependency_lock": "eval/apeiron.Cargo.lock",
+  "dependency_lock_sha256": "6ec715e0d1417c4d6fc9d7c7ef31349285a71a10040603f0207974d0bbcac9c4",
+  "purpose": "Evaluation opponent only. No teacher moves, score targets, or opponent games are added to training replay."
+}

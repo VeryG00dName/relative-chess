@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10191c"><title>Relative Chess</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="/" aria-label="Relative Chess home"><span class="brand-mark">↗</span><span>RELATIVE<span class="brand-light"> / CHESS</span></span></a><span id="service-chip" class="service-chip" title="Engine service (trained checkpoints and Apeiron)"><i></i><span>Engine service: checking…</span></span></header>
+<main class="layout">
+ <section class="workspace" aria-label="Infinite chess board">
+  <div class="board-toolbar"><label class="preset-label"><span>NEW GAME</span><select id="preset" aria-label="New game from a starting position"></select></label><div class="toolbar-actions"><button id="home" title="Focus the side-to-move king">Focus king</button><button id="fit" title="Fit all pieces, including distant ones">Overview</button><button id="follow" class="toggle" aria-pressed="true" title="Move the camera to each new move when it lands off screen">Follow moves</button><button id="arrows" class="toggle" aria-pressed="true" title="Draw the engine's candidate moves for the shown position">Engine arrows</button><button id="relations" class="toggle" aria-pressed="false">Relations</button><button id="model-locations" class="toggle" aria-pressed="false">Model locations</button></div></div>
+  <section id="position-editor" class="position-editor" aria-label="Board editor" hidden>
+   <div class="editor-heading"><h2>Board editor</h2><div class="row-buttons"><button id="editor-clear">Clear board</button><button id="editor-reset">Reset draft</button><button id="editor-cancel">Cancel</button><button id="editor-apply">Use position ↗</button></div></div>
+   <p class="small-note">Choose a piece to place it. Move selects a piece, then its destination; Erase removes it. Drag to pan and scroll to zoom. Applying creates a separate game.</p>
+   <div class="editor-palette" id="editor-palette" aria-label="Pieces and editing tools"></div>
+   <div class="editor-fields"><label>Position name<input id="editor-name" value="Custom position"></label><label>Side to move<select id="editor-turn"><option value="white">White</option><option value="black">Black</option></select></label><label>X<input id="editor-x" inputmode="numeric" value="0"></label><label>Y<input id="editor-y" inputmode="numeric" value="0"></label><button id="editor-place">Place at coordinates</button></div>
+   <p id="editor-selection" class="small-note"></p>
+   <details><summary>Position rules and state <span>+</span></summary><div class="editor-rules">
+    <fieldset><legend>Castling rights</legend><label><input id="editor-castle-K" type="checkbox">White kingside</label><label><input id="editor-castle-Q" type="checkbox">White queenside</label><label><input id="editor-castle-k" type="checkbox">Black kingside</label><label><input id="editor-castle-q" type="checkbox">Black queenside</label></fieldset>
+    <div class="control-row"><label>En passant X (optional)<input id="editor-ep-x" inputmode="numeric"></label><label>En passant Y (optional)<input id="editor-ep-y" inputmode="numeric"></label><label>White promotion rank<input id="editor-white-promotion" inputmode="numeric" value="8"></label><label>Black promotion rank<input id="editor-black-promotion" inputmode="numeric" value="1"></label><label>Halfmove clock<input id="editor-halfmove" type="number" min="0" max="65535" value="0"></label><label>Fullmove number<input id="editor-fullmove" type="number" min="1" max="4294967295" value="1"></label></div>
+    <div class="editor-checks"><label><input id="editor-fifty" type="checkbox" checked>50-move rule</label><label><input id="editor-bounded" type="checkbox">Bounded board</label></div>
+    <div class="control-row" id="editor-bounds" hidden><label>Minimum X<input id="editor-min-x" value="1" inputmode="numeric"></label><label>Maximum X<input id="editor-max-x" value="8" inputmode="numeric"></label><label>Minimum Y<input id="editor-min-y" value="1" inputmode="numeric"></label><label>Maximum Y<input id="editor-max-y" value="8" inputmode="numeric"></label></div>
+   </div></details>
+   <p id="editor-error" class="error" role="alert"></p>
+  </section>
+  <div class="board-shell"><canvas id="board" aria-label="Infinite board: click a piece then a destination; drag to pan; scroll to zoom; right-click a piece or distant marker for alignment guides" tabindex="0"></canvas><div class="board-badge"><span id="turn-dot"></span><span id="turn">Loading position</span></div><div id="arrow-legend" class="arrow-legend" hidden></div><div class="zoom-controls"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button></div></div>
+  <div class="board-info-row"><div class="board-hint" id="board-hint">Drag to pan · Scroll to zoom · Right-click a piece for guides</div><div id="coordinate" class="coordinate">0, 0</div></div>
+  <div id="model-location-panel" class="model-location-panel" hidden>
+   <div class="model-location-controls"><label>Destinations<select id="model-location-scope"><option value="all">All pieces</option><option value="selected">Selected piece</option></select></label><button id="model-location-fit">Fit locations</button><span><i class="location-piece"></i>Piece tokens</span><span><i class="location-destination"></i>Policy destinations</span></div>
+   <p id="model-location-count"></p><p class="small-note">All generated move representatives, without row or arrow limits. Hover a destination for its source and relative offset. The state/value input has piece tokens; these destination squares enter the policy head. Search seeds can choose different representatives of the same relative group.</p>
+  </div>
+  <div id="alignment-guide-info" class="alignment-guide-info" hidden><span id="alignment-guide-label"></span><button id="clear-alignment-guides" aria-label="Clear alignment guides" title="Clear alignment guides (Escape)">×</button></div>
+  <div class="match-bar" aria-label="Match controls">
+   <div class="match-status"><span id="match-state" class="state-pill">Idle</span><span id="match-players"></span></div>
+   <div class="match-buttons"><button id="match-start" title="Run the engines for the sides set to an engine">▶ Start</button><button id="match-pause" title="Pause after the move being searched">⏸ Pause</button><button id="match-stop" title="Cancel the move being searched and stop">■ Stop</button><button id="engine-move" title="One move by the side to move's engine">Engine move</button><label class="delay">Delay<select id="match-delay" aria-label="Delay between engine moves"><option value="0">none</option><option value="300" selected>0.3 s</option><option value="1000">1 s</option><option value="3000">3 s</option></select></label></div>
+   <p id="match-progress" class="match-progress" role="status" aria-live="polite"></p>
+  </div>
+  <div class="step-bar" aria-label="Step through the game"><button id="step-first" aria-label="Start of game (Home)" title="Start (Home)">⏮</button><button id="step-prev" aria-label="Previous position (←)" title="Previous (←)">◀</button><span id="step-label">—</span><button id="step-next" aria-label="Next position (→)" title="Next (→)">▶</button><button id="step-last" aria-label="Live position (End)" title="Live position (End)">⏭</button><button id="undo" title="Remove the last move">↶ Undo</button><button id="continue" title="Start a new game from the shown position; this game is kept">Continue from here</button></div>
+  <div id="material" class="material" aria-label="Material and captured pieces" title="Standard values: pawn 1, knight 3, bishop 3, rook 5, queen 9"></div>
+  <div id="line-preview" class="line-preview" hidden><b id="line-preview-label"></b><span>Hypothetical line · game unchanged</span><div><button id="pv-prev">◀ Previous</button><button id="pv-next">Next ▶</button><button id="pv-branch">Open as separate game</button><button id="pv-close">Return to game</button></div></div>
+  <div class="under-board"><p id="description">An open board, with no artificial search window.</p><div><button id="edit-position">Edit position</button><button id="import">Import</button><button id="save-game">Save snapshot</button><button id="export">Export game</button><button id="icn">Copy ICN</button></div></div>
+  <p id="autosave-status" class="small-note" role="status" aria-live="polite"></p>
+  <div class="exact-move"><span class="eyebrow">EXACT DESTINATION</span><span id="source-label">Select a piece</span><label>X <input id="target-x" inputmode="numeric" placeholder="1000000" aria-label="Destination x coordinate"></label><label>Y <input id="target-y" inputmode="numeric" placeholder="0" aria-label="Destination y coordinate"></label><label><select id="promotion" aria-label="Promotion piece"><option value="Q">Queen</option><option value="R">Rook</option><option value="B">Bishop</option><option value="N">Knight</option></select></label><button id="move">Move ↗</button></div>
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+ </section>
+ <aside class="lab" aria-label="Game, analysis and library">
+  <div class="tabs" role="tablist"><button role="tab" id="tab-game" aria-controls="panel-game" aria-selected="true">Game</button><button role="tab" id="tab-analyze" aria-controls="panel-analyze" aria-selected="false">Analyze</button><button role="tab" id="tab-library" aria-controls="panel-library" aria-selected="false">Library</button></div>
+
+  <section id="panel-game" role="tabpanel" aria-labelledby="tab-game">
+   <div class="players"><div class="player" id="player-white"></div><div class="player" id="player-black"></div></div>
+   <div class="section-heading"><h3>Moves</h3><span id="move-count">0</span></div>
+   <div id="move-list" class="move-list" aria-label="Move list"></div>
+   <div class="section-heading"><h3>Evaluation</h3><span class="small-note">positive favours White</span></div>
+   <div id="graph" class="graph"></div>
+   <div id="position-info" class="position-info"></div>
+  </section>
+
+  <section id="panel-analyze" role="tabpanel" aria-labelledby="tab-analyze" hidden>
+   <div class="player analyze-engine" id="analyze-engine"></div>
+   <div class="analyze-buttons"><button id="analyze" class="primary"><span>Analyze shown position</span><span>↗</span></button><button id="analyze-stop">Stop</button><button id="analysis-reset" title="Clear retained analysis trees; the next search starts fresh">Reset search</button></div>
+   <p id="analysis-progress" class="small-note" role="status" aria-live="polite"></p>
+   <div id="analysis-summary" class="analysis-summary"></div>
+   <details id="analysis-options"><summary>Analysis data and display limits <span>+</span></summary><p class="small-note">Zero means all available. Data and line limits refresh the retained analysis when available; row and arrow limits apply immediately. PUCT adds fresh visits to retained work; Reset search clears it. Apeiron uses its MultiPV setting for line count.</p><div class="control-row"><label>Root choices returned<input id="data-limit" type="number" min="0" value="0"></label><label>Rows displayed<input id="row-limit" type="number" min="0" value="25"></label><label>Candidate arrows<input id="arrow-limit" type="number" min="0" value="5"></label><label>Line selection<select id="line-mode"><option value="branches">Top searched lines (shared first moves)</option><option value="root_moves">One line per first move</option></select></label><label>Lines returned<input id="line-limit" type="number" min="0" value="3"></label><label>Plies per line<input id="pv-limit" type="number" min="0" max="256" value="24"></label><label>Graph series (0 = all)<input id="graph-series-limit" type="number" min="0" value="0"></label><label>Choice browser<select id="choice-source"><option value="engine">Engine root choices</option><option value="relative">All referee relative actions</option></select></label></div><button id="analysis-export">Export complete analysis JSON</button></details>
+   <div class="metrics" id="builtin-metrics" hidden><div><span id="metric-actions">—</span><small id="metric-actions-label">relative actions</small></div><div><span id="metric-expanded">—</span><small id="metric-expanded-label">root choices searched</small></div><div><span id="metric-nodes">—</span><small id="metric-nodes-label">tree nodes</small></div><div><span id="metric-ms">—</span><small>milliseconds</small></div></div>
+   <div class="coverage" id="builtin-coverage" hidden><div><span>Root exploration</span><span id="coverage-label">Awaiting analysis</span></div><div class="coverage-track"><div id="coverage-bar"></div></div></div>
+   <details id="profile"><summary>Where the built-in search spends its time <span>+</span></summary><div class="profile-row"><span>Candidate generation</span><b id="candidate-ms">—</b></div><div class="profile-row"><span>Policy features & ranking</span><b id="ranking-ms">—</b></div><div class="profile-row"><span>Raw representatives across tree</span><b id="raw-count">—</b></div><div class="profile-row"><span>Actions across tree</span><b id="generated-count">—</b></div><div class="profile-row"><span>Maximum search depth</span><b id="search-depth">—</b></div></details>
+   <details id="engine-debug"><summary>Complete recorded analysis and search statistics <span>+</span></summary><pre id="engine-debug-json"></pre></details>
+   <details id="advanced"><summary>Advanced built-in search settings <span>+</span></summary><div class="control-row"><label>Initial width<input id="width" type="number" min="1" max="256" value="4"></label><label>Growth<input id="growth" type="number" min="0.1" max="16" step="0.1" value="1.5"></label></div></details>
+   <div class="section-heading"><h3>Relative choices</h3><span id="candidate-count">0</span></div><p id="candidate-help" class="small-note">The grouped moves of the shown position. Analyze to rank them; preview any move, then use its arrow to play it.</p><div id="candidates" class="candidates"></div>
+   <div id="preview" class="preview" hidden><span class="eyebrow">SELECTED RELATIVE ACTION</span><p id="preview-meaning"></p><code id="preview-coordinates"></code><small id="preview-region"></small><button id="resample">Resolve another concrete square ⤨</button></div>
+   <div class="model-status"><i></i><p id="model-status">Built-in search: handcrafted evaluation, no trained weights</p></div>
+  </section>
+
+  <section id="panel-library" role="tabpanel" aria-labelledby="tab-library" hidden>
+   <div class="current-game"><label>This game<input id="game-name" aria-label="Game name"></label><p id="game-source" class="small-note"></p><div class="row-buttons"><button id="game-duplicate">Duplicate</button><button id="game-delete">Delete</button></div><p id="storage-status" class="small-note"></p></div>
+   <div class="section-heading"><h3>Game storage</h3><span id="library-count">0</span></div>
+   <p class="small-note">Autosaves rotate through the latest 10 games, within a 64 MiB budget. Manual snapshots stay until you delete them. Export downloads a separate file.</p>
+   <div id="library" class="library"></div>
+   <div class="section-heading"><h3>Evaluation games</h3></div>
+   <div class="eval-picker"><label>Report<select id="eval-report" aria-label="Evaluation report"></select></label><label>Game<select id="eval-game" aria-label="Evaluation game"></select></label><button id="eval-open">Open evaluation game</button><p id="eval-info" class="small-note">Reports under runs/ load when this tab opens.</p></div>
+  </section>
+ </aside>
+</main>
+<footer><span>AN EXPERIMENT IN RELATIVE ACTIONS</span><span>Classical pieces · Fixed promotion ranks · Exact integer coordinates</span></footer>
+<dialog id="import-dialog"><form method="dialog"><div class="dialog-heading"><h2>Import</h2><button aria-label="Close import dialog">×</button></div><p>Paste or choose a saved game (.json), an exported position JSON or a standard FEN. Games are replayed through the referee before they replace anything. FEN positions use the open board unless bounded mode is selected.</p><input id="import-file" type="file" accept=".json,application/json" aria-label="Game or position file"><p id="import-file-info" class="small-note"></p><textarea id="import-text" spellcheck="false" aria-label="Game JSON, position JSON or FEN" placeholder="Paste here, or choose a file above"></textarea><label class="bounded"><input id="bounded" type="checkbox"> Use an 8 × 8 board for FEN validation</label><p id="import-progress" role="status" aria-live="polite"></p><p id="import-error" role="alert"></p><button type="button" id="import-load" class="primary">Import ↗</button><button type="button" id="import-cancel" hidden>Cancel loading</button></form></dialog>
+<script src="/game.js"></script>
+<script src="/storage.js"></script>
+<script src="/app.js"></script>
+</body></html>
